@@ -24,6 +24,8 @@
 ![ACS](https://img.shields.io/badge/Data-ACS_2023_PUMS-176B87?style=flat-square)
 ![LaTeX](https://img.shields.io/badge/Manuscript-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
+[![Download](https://img.shields.io/badge/Download-Reproducibility_Package-007F78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/phdPokou/When-Is-Information-Enough/releases/tag/1.0.0)
+
 [Overview](#overview) · [Method](#mathematical-framework) · [Results](#key-results) · [Experiments](#experimental-design) · [Reproduce](#reproduction) · [Citation](#citation)
 
 </div>
